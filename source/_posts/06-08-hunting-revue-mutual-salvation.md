@@ -1,7 +1,7 @@
 ---
-title: 从相互救赎的 Revue 角度解读“狩猎的 Revue”——关于星见纯那与大场奈奈无意识中抱有的课题
+title: 从相互救赎的 Revue 角度解读“狩猎的 Revue”——关于星见纯那与大场奈奈无意识中抱有的问题
 img: https://assets.st-note.com/production/uploads/images/107162705/rectangle_large_type_2_3315fe9c7b12a0b90c4b767aedb8414f.jpeg
-date: 2026-12-08
+date: 2026-12-09
 author: 
   name: 歌舞孝
 origin_url: 
